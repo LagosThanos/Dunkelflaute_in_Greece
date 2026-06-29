@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the associated paper (see preferred-citation)."
+title: "Dunkelflaute in Greece: an 86-year ERA5-based event catalogue and statistical characterization"
+type: software
+authors:
+  - given-names: "Athanasios-Rafail"
+    family-names: "Lagos"
+    mail: a_r_lagos@power.ece.ntua.gr
+    orcid: "https://orcid.org/0000-0001-7773-1192"
+    affiliation: "National Technical University of Athens (NTUA), Greece"
+  - given-names: "Nikos D."
+    family-names: "Hatziargyriou"
+    mail: nh@power.ece.ntua.gr
+    orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO
+    affiliation: "National Technical University of Athens (NTUA), Greece"
+version: "1.0.0"
+date-released: "2026-06-29"
+license: MIT
+repository-code: "PLACEHOLDER_REPO_URL"
+doi: "PLACEHOLDER_ZENODO_DOI"          # TODO: Zenodo concept/version DOI after first release
+keywords:
+  - Dunkelflaute
+  - energy drought
+  - wind and solar
+  - capacity factor
+  - ERA5
+  - extreme events
+  - Greece
+preferred-citation:
+  type: article
+  title: "Dunkelflaute in Greece: An 86-Year Multi-Dataset Characterization of Renewable Energy Droughts"
+  status: submitted          # TODO change to "published" (with journal/doi/volume) on acceptance
+  year: 2026
+  authors:
+    - given-names: "Athanasios Rafail"
+      family-names: "Lagos"
+    - given-names: "Nikos D."
+      family-names: "Hatziargyriou"

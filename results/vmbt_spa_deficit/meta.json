@@ -1,0 +1,61 @@
+{
+  "method": "Sequent Peak Algorithm max cumulative deficit per VMBT event",
+  "spa_recursion": "ED_t = max(0, ED_{t-1} + (theta - a_t)); energy_deficit = max_t ED_t",
+  "baseline": "zero-initialised at event's first hour (strictly within event; no carry-in)",
+  "theta_source": "per-event VMBT theta_value (tau_frac * dataset mean); NOT re-derived from sub-interval",
+  "units": "CF-hours (dimensionless CF x hours; fraction of fleet rated power x hours; NOT MWh)",
+  "energy_deficit_definition": "running MAXIMUM of ED_t over inclusive [start,end] (independent of SPA peak/duration convention)",
+  "combined_construction": {
+    "weights": {
+      "wind": 0.32,
+      "solar": 0.68
+    },
+    "join": "inner-join wind&solar on common hourly UTC index; PECD native no-leap as-is",
+    "mean_match_vs_vmbt_summary": {
+      "ERA5_cal": {
+        "rebuilt_mean": 0.19910067235937365,
+        "stored_mean": 0.1991006723593736,
+        "match": true
+      },
+      "PECD": {
+        "rebuilt_mean": 0.19575367242188,
+        "stored_mean": 0.19575367242188,
+        "match": true
+      }
+    }
+  },
+  "datasets": [
+    "ERA5_cal",
+    "PECD"
+  ],
+  "all_events_positive_deficit": true,
+  "sources": {
+    "ERA5_cal_wind": {
+      "path": "data/era5_calibrated_cf/era5_wind_cf_calibrated.parquet",
+      "sha256": "1b9cc85af6ee34f7288902b0907751dbadabca569aa9fc55a2c8a929e6e65d1b",
+      "mtime_utc": "2026-06-29T10:02:03.750106+00:00"
+    },
+    "ERA5_cal_solar": {
+      "path": "data/era5_calibrated_cf/era5_solar_cf_calibrated.parquet",
+      "sha256": "32767bf47d7d849b3819c98977be8b6de55346f0da1cd2abc33c7afd1085b357",
+      "mtime_utc": "2026-06-29T10:02:03.783938+00:00"
+    },
+    "PECD_wind": {
+      "path": "data/entso-e_cf/entso-e_cf_wind.parquet",
+      "sha256": "ee21cc407f872c35bb17cd71717345ea43b81acbce22c6c67faa73a18788e71b",
+      "mtime_utc": "2026-06-29T10:02:03.683269+00:00"
+    },
+    "PECD_solar": {
+      "path": "data/entso-e_cf/entso-e_cf_solar.parquet",
+      "sha256": "41735734975c1083ea681b1c32c5295334f5018282ca5aaf8cc0233e3791b697",
+      "mtime_utc": "2026-06-29T10:02:03.713305+00:00"
+    },
+    "detection_events": {
+      "path": "results/vmbt_detection/vmbt_events.parquet",
+      "sha256": "ce8a5b656b7c64f5dab19d15582eb2a58128ad0714e0cee9992c9da56ef80a71",
+      "mtime_utc": "2026-06-29T13:54:05.254802+00:00"
+    }
+  },
+  "generated_utc": "2026-06-29T13:54:06Z",
+  "this_script": "vmbt_spa_deficit.py"
+}

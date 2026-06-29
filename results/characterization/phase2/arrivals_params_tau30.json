@@ -1,0 +1,166 @@
+{
+  "tau_frac": 0.3,
+  "theta_value": 0.059730201707812,
+  "n_events": 46,
+  "operative_nhpp": {
+    "tau_frac": 0.3,
+    "theta_value": 0.059730201707812,
+    "annual_mean_rate": 0.5329759080256794,
+    "intensity": {
+      "form": "fourier",
+      "candidate": "fourier1",
+      "params": {
+        "harmonics": 1,
+        "coef": [
+          -6.5361574513544225,
+          7.448552201225794,
+          -2.4405287436220977
+        ]
+      }
+    },
+    "overdispersion": {
+      "model": "poisson",
+      "nb_shape": null
+    },
+    "exposure_window": {
+      "start": "1940-01-01 07:00:00+00:00",
+      "end": "2026-04-22 14:00:00+00:00",
+      "span_years": 86.3078411375091,
+      "n_hours": 756560,
+      "source": "C:\\Users\\lagos\\Desktop\\Dunkelflaute\\Dunkelflaute_in_Greece\\results\\vmbt_detection\\meta.json"
+    },
+    "selection_rule": "fourier1: fewest-harmonic form passing the time-rescaling KS (p=0.139) and pooled monthly chi2 (p=None). Raw 12-cell chi2 INVALID (9 months expected<5)."
+  },
+  "reference_circular_kde": {
+    "kappa": 33.7838376794811,
+    "bandwidth_rad": 0.17204636810703436,
+    "bandwidth_days": 9.99444092271345,
+    "Rbar": 0.9338415193381366,
+    "sigma_circ_rad": 0.36999603960037386,
+    "mean_doy": 346.6063246493184
+  },
+  "candidate_table": {
+    "fourier1": {
+      "form": "fourier",
+      "k_params": 3,
+      "loglik": -9.96072704842934,
+      "aic": 25.92145409685868,
+      "time_rescaling_ks_p": 0.13883082627132481,
+      "pooled_monthly_chi2_p": null,
+      "raw_chi2_invalid": true,
+      "annual_integral": 0.5329759080256794,
+      "params": {
+        "harmonics": 1,
+        "coef": [
+          -6.5361574513544225,
+          7.448552201225794,
+          -2.4405287436220977
+        ]
+      },
+      "chosen": true
+    },
+    "fourier2": {
+      "form": "fourier",
+      "k_params": 5,
+      "loglik": -9.09368357650127,
+      "aic": 28.18736715300254,
+      "time_rescaling_ks_p": 0.5325788167927115,
+      "pooled_monthly_chi2_p": null,
+      "raw_chi2_invalid": true,
+      "annual_integral": 0.5329759080256794,
+      "params": {
+        "harmonics": 2,
+        "coef": [
+          -25.320332467969216,
+          33.310272743070904,
+          -8.427805503523242,
+          -7.108386353423051,
+          3.493327978768258
+        ]
+      },
+      "chosen": false
+    },
+    "fourier3": {
+      "form": "fourier",
+      "k_params": 7,
+      "loglik": -8.736117583607275,
+      "aic": 31.47223516721455,
+      "time_rescaling_ks_p": 0.6095612738689831,
+      "pooled_monthly_chi2_p": null,
+      "raw_chi2_invalid": true,
+      "annual_integral": 0.5329759080256794,
+      "params": {
+        "harmonics": 3,
+        "coef": [
+          -32.75042242733849,
+          48.63798484439334,
+          8.299794429856027,
+          -19.076134333672655,
+          -10.747805807494045,
+          4.167982529239332,
+          3.9132998546326276
+        ]
+      },
+      "chosen": false
+    },
+    "fourier4": {
+      "form": "fourier",
+      "k_params": 9,
+      "loglik": -6.967369323165222,
+      "aic": 31.934738646330445,
+      "time_rescaling_ks_p": 0.8635942097592146,
+      "pooled_monthly_chi2_p": null,
+      "raw_chi2_invalid": true,
+      "annual_integral": 0.5329759080256795,
+      "params": {
+        "harmonics": 4,
+        "coef": [
+          -2334.4501717369485,
+          3748.1979824480077,
+          -916.6393281362734,
+          -1887.194072076257,
+          988.5686199983116,
+          538.1816091552457,
+          -483.9208275056642,
+          -63.566438280073726,
+          97.78089480502808
+        ]
+      },
+      "chosen": false
+    },
+    "monthly": {
+      "form": "monthly",
+      "k_params": 12,
+      "loglik": -18.088329352047765,
+      "aic": 60.17665870409553,
+      "time_rescaling_ks_p": 0.28337256784136344,
+      "pooled_monthly_chi2_p": null,
+      "raw_chi2_invalid": true,
+      "annual_integral": 0.5328735790058805,
+      "params": {
+        "month_rates": [
+          1.500629923368235,
+          0.15103742735199766,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.136420902124385,
+          2.2554922484564988,
+          2.319155336114545
+        ]
+      },
+      "chosen": false
+    }
+  },
+  "provenance": {
+    "seed": 20260605,
+    "loader": "catalogue_io.load_catalogue",
+    "nhpp_module": "seasonal_nhpp.ArrivalProcess",
+    "exposure_source": "C:\\Users\\lagos\\Desktop\\Dunkelflaute\\Dunkelflaute_in_Greece\\results\\vmbt_detection\\meta.json",
+    "stats_file": "arrivals_stats_tau30.json"
+  }
+}

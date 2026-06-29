@@ -1,0 +1,5 @@
+section,dataset,tau_frac,metric,value
+combined,ERA5_cal,,mean,0.19910067235937365
+combined,ERA5_cal,,n_hours,756560.0
+combined,PECD,,mean,0.19575367242188
+combined,PECD,,n_hours,332880.0

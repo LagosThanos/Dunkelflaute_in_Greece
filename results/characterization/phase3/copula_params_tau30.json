@@ -1,0 +1,142 @@
+{
+  "tau": 0.3,
+  "theta_value": 0.059730201707812,
+  "n_events": 46,
+  "family": "frank",
+  "params": [
+    2.9618216672453674
+  ],
+  "param": 2.9618216672453674,
+  "model_tau": 0.3039066351785791,
+  "model_lambda_U": 0.0,
+  "model_lambda_L": 0.0,
+  "selection_rule": "NO genuine upper-tail dependence: observed lambda_U(0.90) cond=0.200 within Gaussian-null 95% [0.000,0.600] (median 0.200, B=2000); finite-sample artefact of the biased estimator. Chose best-AIC overall -> 'frank'. NOTE: n=46 (<100) -> the tail-test is UNDERPOWERED; tail verdict reported but not over-claimed.",
+  "tail_dependence_present": false,
+  "tail_test_underpowered": true,
+  "marginal_pit": {
+    "method": "phase1 operative bounded-KDE (F = KDE CDF)",
+    "duration_bandwidth": 1.8613594298839287,
+    "deficit_bandwidth": 0.03611087229507816,
+    "source": "C:\\Users\\lagos\\Desktop\\Dunkelflaute\\Dunkelflaute_in_Greece\\results\\characterization\\phase1\\marginals_params_tau30.json",
+    "note": "copula fit on KDE-PIT pseudo-obs; the SAME KDE F^-1 maps copula draws back in Phase 4/5 (internally consistent)."
+  },
+  "empirical_dependence": {
+    "spearman_rho": 0.3660474931113745,
+    "kendall_tau": 0.25829203509281273
+  },
+  "candidate_aic_table": {
+    "gaussian": {
+      "aic": -5.114736669306763,
+      "bic": -3.2860952728176676,
+      "params": [
+        0.40350015684633644
+      ],
+      "model_tau": 0.2644130371699477,
+      "model_lambda_U": 0.0,
+      "model_lambda_L": 0.0
+    },
+    "frank": {
+      "aic": -6.358544372572652,
+      "bic": -4.529902976083557,
+      "params": [
+        2.9618216672453674
+      ],
+      "model_tau": 0.3039066351785791,
+      "model_lambda_U": 0.0,
+      "model_lambda_L": 0.0
+    },
+    "clayton": {
+      "aic": 0.39106920847089865,
+      "bic": 2.2197106049599937,
+      "params": [
+        0.2629751026658996
+      ],
+      "model_tau": 0.11620768710893087,
+      "model_lambda_U": 0.0,
+      "model_lambda_L": 0.07166232433966441
+    },
+    "survival_clayton": {
+      "aic": -6.345542328122622,
+      "bic": -4.516900931633527,
+      "params": [
+        0.6216983648770972
+      ],
+      "model_tau": 0.23713573354051423,
+      "model_lambda_U": 0.3279398043141603,
+      "model_lambda_L": 0.0
+    },
+    "gumbel": {
+      "aic": -5.27354553842741,
+      "bic": -3.4449041419383146,
+      "params": [
+        1.342155352144178
+      ],
+      "model_tau": 0.2549297677035398,
+      "model_lambda_U": 0.3239441400413221,
+      "model_lambda_L": 0.0
+    },
+    "joe": {
+      "aic": -4.837017821798964,
+      "bic": -3.0083764253098693,
+      "params": [
+        1.4951639957151308
+      ],
+      "model_tau": 0.21765357737936164,
+      "model_lambda_U": 0.41022460586015597,
+      "model_lambda_L": 0.0
+    },
+    "studentt": {
+      "aic": -3.0555046269919623,
+      "bic": 0.6017781659862278,
+      "params": [
+        0.40468062174016717,
+        149.9999999949082
+      ],
+      "model_tau": 0.26523460895979306,
+      "model_lambda_U": 3.039174091305068e-13,
+      "model_lambda_L": 3.039174091305068e-13
+    }
+  },
+  "gaussian_null_tail_test": {
+    "gaussian_rho": 0.40350015684633644,
+    "B": 2000,
+    "bands": {
+      "cond_0.9": {
+        "lo": 0.0,
+        "med": 0.2,
+        "hi": 0.6,
+        "obs": 0.2,
+        "obs_exceeds_hi": false
+      },
+      "cond_0.95": {
+        "lo": 0.0,
+        "med": 0.3333333333333333,
+        "hi": 0.6666666666666666,
+        "obs": 0.0,
+        "obs_exceeds_hi": false
+      },
+      "log_0.9": {
+        "lo": -0.326511563677764,
+        "med": -0.0664618285654508,
+        "hi": 0.4331915107973725,
+        "obs": -0.0664618285654508,
+        "obs_exceeds_hi": false
+      },
+      "log_0.95": {
+        "lo": -0.7247604983056113,
+        "med": -0.24336009528597913,
+        "hi": 0.2264391614548633,
+        "obs": -0.7247604983056113,
+        "obs_exceeds_hi": false
+      }
+    },
+    "tail_dependence_present": false
+  },
+  "provenance": {
+    "seed": 20260605,
+    "null_boot": 2000,
+    "loader": "catalogue_io.load_catalogue",
+    "copula_module": "event_copula",
+    "stats_file": "copula_stats_tau30.json"
+  }
+}

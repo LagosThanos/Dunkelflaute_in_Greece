@@ -1,0 +1,182 @@
+{
+  "tau": 0.5,
+  "theta_value": 0.0995503361796868,
+  "n_events": 675,
+  "seed": 20260605,
+  "pit_uniform_ks": {
+    "duration_u": {
+      "stat": 0.12228080078758174,
+      "p": 2.967161726683144e-09
+    },
+    "deficit_v": {
+      "stat": 0.031439024271406324,
+      "p": 0.5069941794280612
+    }
+  },
+  "empirical_dependence": {
+    "spearman_rho": 0.7022839686550771,
+    "spearman_p": 2.0764347028037748e-101,
+    "kendall_tau": 0.5184040393283711,
+    "kendall_p": 5.587312519665109e-88,
+    "lambda_U_conditional": {
+      "0.9": {
+        "point": 0.6617647058823529,
+        "ci_lo": 0.5522388059701493,
+        "ci_hi": 0.75,
+        "q": 0.9,
+        "n_boot": 1000
+      },
+      "0.95": {
+        "point": 0.5882352941176471,
+        "ci_lo": 0.45454545454545453,
+        "ci_hi": 0.7352941176470589,
+        "q": 0.95,
+        "n_boot": 1000
+      }
+    }
+  },
+  "copulas": {
+    "gaussian": {
+      "family": "gaussian",
+      "params": [
+        0.7315406647070586
+      ],
+      "param": 0.7315406647070586,
+      "n_param": 1,
+      "loglik": 233.84970255891818,
+      "aic": -465.69940511783636,
+      "bic": -461.1846924269638,
+      "model_tau": 0.522396770883058,
+      "model_lambda_U": 0.0,
+      "model_lambda_L": 0.0
+    },
+    "frank": {
+      "family": "frank",
+      "params": [
+        6.287201378492228
+      ],
+      "param": 6.287201378492228,
+      "n_param": 1,
+      "loglik": 229.3695979368025,
+      "aic": -456.739195873605,
+      "bic": -452.22448318273246,
+      "model_tau": 0.5288679608078161,
+      "model_lambda_U": 0.0,
+      "model_lambda_L": 0.0
+    },
+    "clayton": {
+      "family": "clayton",
+      "params": [
+        1.124241734259879
+      ],
+      "param": 1.124241734259879,
+      "n_param": 1,
+      "loglik": 104.88452822614965,
+      "aic": -207.7690564522993,
+      "bic": -203.25434376142678,
+      "model_tau": 0.35984466948624494,
+      "model_lambda_U": 0.0,
+      "model_lambda_L": 0.5398055007746668
+    },
+    "survival_clayton": {
+      "family": "survival_clayton",
+      "params": [
+        1.8001867095857687
+      ],
+      "param": 1.8001867095857687,
+      "n_param": 1,
+      "loglik": 261.8880899792822,
+      "aic": -521.7761799585644,
+      "bic": -517.2614672676918,
+      "model_tau": 0.47371006930919823,
+      "model_lambda_U": 0.6804221752282174,
+      "model_lambda_L": 0.0
+    },
+    "gumbel": {
+      "family": "gumbel",
+      "params": [
+        2.095481387024168
+      ],
+      "param": 2.095481387024168,
+      "n_param": 1,
+      "loglik": 263.35954350378995,
+      "aic": -524.7190870075799,
+      "bic": -520.2043743167073,
+      "model_tau": 0.5227826855479167,
+      "model_lambda_U": 0.6079439373035154,
+      "model_lambda_L": 0.0
+    },
+    "joe": {
+      "family": "joe",
+      "params": [
+        2.6083783851344746
+      ],
+      "param": 2.6083783851344746,
+      "n_param": 1,
+      "loglik": 257.13139587386996,
+      "aic": -512.2627917477399,
+      "bic": -507.74807905686737,
+      "model_tau": 0.4655172054705168,
+      "model_lambda_U": 0.6956057743447217,
+      "model_lambda_L": 0.0
+    },
+    "studentt": {
+      "family": "studentt",
+      "params": [
+        0.7408338455700175,
+        12.532353185607079
+      ],
+      "param": 0.7408338455700175,
+      "n_param": 2,
+      "loglik": 238.80029799347577,
+      "aic": -473.60059598695153,
+      "bic": -464.5711706052065,
+      "model_tau": 0.5311388326362234,
+      "model_lambda_U": 0.17841286574368548,
+      "model_lambda_L": 0.17841286574368548
+    }
+  },
+  "selection": {
+    "chosen": "gumbel",
+    "best_aic_overall": "gumbel",
+    "tie_within_2": [
+      "gumbel"
+    ],
+    "rule": "GENUINE upper-tail dependence: observed lambda_U(0.90) cond=0.662, logcop=0.626 BOTH exceed Gaussian-null 97.5% (0.588/0.544, B=2000); chose best-AIC tail family ('gumbel', 'joe', 'survival_clayton', 'studentt') -> 'gumbel'. Best overall AIC was 'gumbel'."
+  },
+  "gaussian_null_tail_test": {
+    "gaussian_rho": 0.7315406647070586,
+    "B": 2000,
+    "bands": {
+      "cond_0.9": {
+        "lo": 0.39705882352941174,
+        "med": 0.5,
+        "hi": 0.5882352941176471,
+        "obs": 0.6617647058823529,
+        "obs_exceeds_hi": true
+      },
+      "cond_0.95": {
+        "lo": 0.29411764705882354,
+        "med": 0.4117647058823529,
+        "hi": 0.5588235294117647,
+        "obs": 0.5882352941176471,
+        "obs_exceeds_hi": true
+      },
+      "log_0.9": {
+        "lo": 0.32841922261164824,
+        "med": 0.44508188731875276,
+        "hi": 0.5439496727810562,
+        "obs": 0.6255599914241115,
+        "obs_exceeds_hi": true
+      },
+      "log_0.95": {
+        "lo": 0.2484325087735435,
+        "med": 0.3744150198453893,
+        "hi": 0.5307568821174709,
+        "obs": 0.5618753655738487,
+        "obs_exceeds_hi": true
+      }
+    },
+    "tail_dependence_present": true
+  }
+}
