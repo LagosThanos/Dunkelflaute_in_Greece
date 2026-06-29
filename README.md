@@ -3,7 +3,7 @@
 *An 86-year climatology and statistical characterization of combined wind–solar energy-drought (Dunkelflaute) events in Greece, derived from a calibrated ERA5 capacity-factor record (1940–2026).*
 
 <!-- Badges: fill in the Zenodo DOI once you cut the first GitHub release. -->
-[![DOI](https://zenodo.org/badge/DOI/PLACEHOLDER_ZENODO_DOI.svg)](https://doi.org/PLACEHOLDER_ZENODO_DOI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21041511.svg)](https://doi.org/10.5281/zenodo.21041511)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.9](https://img.shields.io/badge/python-3.9-blue.svg)](https://www.python.org/)
 

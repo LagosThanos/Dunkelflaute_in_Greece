@@ -16,8 +16,8 @@ authors:
 version: "1.0.0"
 date-released: "2026-06-29"
 license: MIT
-repository-code: "PLACEHOLDER_REPO_URL"
-doi: "PLACEHOLDER_ZENODO_DOI"          # TODO: Zenodo concept/version DOI after first release
+repository-code: "https://github.com/LagosThanos/Dunkelflaute_in_Greece"
+doi: "10.5281/zenodo.21041511"
 keywords:
   - Dunkelflaute
   - energy drought
